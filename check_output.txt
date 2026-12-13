@@ -1,0 +1,5 @@
+s = 17/100 N = 240 scale = 1000000000000
+boxes = 37440 worst (p,j) = (191, 112)
+maximum numerator = 978322831148291825440283963028732854 denominator = 1000000000000000000000000000000000000
+row majorant <= 1222903539/1250000000
+PASS. Every growing branch satisfies sigma < 17/100
